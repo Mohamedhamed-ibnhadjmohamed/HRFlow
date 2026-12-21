@@ -1,5 +1,7 @@
 const express = require("express");
 const cors = require("cors");
+
+
 require("dotenv").config();
 const authRoutes = require("./routes/authRoutes");
 const employeeRoutes = require("./routes/employeeRoutes");
@@ -33,6 +35,11 @@ app.use("/api/leave-requests", leaveRequestRoutes);
 
 // Port du serveur
 const PORT = process.env.PORT || 5000;
+
+
+app.use(cors({
+  origin: ["http://localhost:5173", "http://127.0.0.1:5173"]
+}));
 
 // Démarrage du serveur après connexion MongoDB
 const startServer = async () => {

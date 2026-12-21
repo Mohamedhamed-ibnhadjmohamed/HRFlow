@@ -19,7 +19,7 @@ const generateToken = (userId, role) => {
 // Inscription d'un utilisateur
 const register = async (req, res) => {
     try {
-        const { name, email, password, role } = req.body;
+        const { name, email, password } = req.body;
 
         // Vérifier les champs obligatoires
         if (!name || !email || !password) {
@@ -47,7 +47,7 @@ const register = async (req, res) => {
             name,
             email: email.trim().toLowerCase(),
             password: hashedPassword,
-            role: role === "user"
+            role: "user"
         });
 
         // Générer le token
