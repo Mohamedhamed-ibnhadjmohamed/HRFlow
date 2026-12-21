@@ -9,7 +9,7 @@ import Login from "./pages/auth/Login";
 import Dashboard from "./pages/dashboard/dashboard";
 import Employees from "./pages/employees/Employees";
 import Departments from "./pages/departments/departments";
-import LeaveRequests from "./pages/leaveRequests/LeaveRequests";
+import LeaveRequests from "./pages/leaveRequests/leaveRequests";
 import Missions from "./pages/missions/Missions";
 
 function App() {
