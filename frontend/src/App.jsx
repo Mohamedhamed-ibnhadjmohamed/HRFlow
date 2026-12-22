@@ -10,7 +10,8 @@ import Dashboard from "./pages/dashboard/dashboard";
 import Employees from "./pages/employees/Employees";
 import Departments from "./pages/departments/departments";
 import LeaveRequests from "./pages/leaveRequests/leaveRequests";
-import Missions from "./pages/missions/Missions";
+import Missions from "./pages/missions/missions";
+
 
 function App() {
   return (
